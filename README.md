@@ -634,20 +634,7 @@ This project is available under **dual licensing**:
 
 ### 💼 Commercial Use
 
-For commercial use, please **contact me** for licensing options.
-
-**Commercial use includes:**
-- Building blogs for clients (paid work)
-- Using in products or services that generate revenue
-- Integrating into SaaS platforms
-- Selling as a premium template
-
-**Why dual licensing?**  
-I want this template to be freely available for personal use and learning while ensuring sustainable development through commercial licensing.
-
-📧 **Contact for commercial license:** [tomi.seregi99@gmail.com](mailto:tomi.seregi99@gmail.com)
-
-**Questions about licensing?** Email me - I'm happy to help you determine which license fits your use case!
+Commercial use requires a separate license. See [LICENSE.md](LICENSE.md) for the applicable terms and licensing contact.
 
 ---
 
@@ -672,7 +659,6 @@ If this project helped you launch your blog, please consider:
 - 🍴 **Forking** and contributing
 - 📢 **Sharing** with others who might find it useful
 - 💬 **Tweeting** about your experience
-- ☕ **[Buy me a coffee](https://buymeacoffee.com/akzar1el)** *(optional)*
 
 Every star motivates me to keep improving this project! 🚀
 
