@@ -621,20 +621,7 @@ Contributions make the open-source community amazing! Any contributions you make
 
 ## 📄 License
 
-This project is available under **dual licensing**:
-
-### ✅ Personal & Educational Use (Free)
-
-**Free to use** for the non-commercial purposes described in [LICENSE.md](LICENSE.md) and [LICENSE-MIT.txt](LICENSE-MIT.txt), including:
-- Personal blogs and portfolios
-- Educational projects and learning
-- Non-profit organizations
-- Open-source projects
-- Hobby projects
-
-### 💼 Commercial Use
-
-Commercial use requires a separate license. See [LICENSE.md](LICENSE.md) for the applicable terms and licensing contact.
+The template is licensed for the personal, educational and other non-commercial purposes described in [LICENSE.md](LICENSE.md) and [LICENSE-MIT.txt](LICENSE-MIT.txt). Commercial usage is subject to separate permission under those terms.
 
 ---
 
@@ -671,12 +658,6 @@ Built with ❤️ using amazing open-source tools:
 - [Vercel](https://vercel.com/) for seamless deployment
 - [Tailwind CSS](https://tailwindcss.com/) for beautiful styling
 - The open-source community for inspiration and support
-
----
-
-## 📈 Stats
-
-![GitHub Repo Stats](https://github-readme-stats.vercel.app/api/pin/?username=AKzar1el&repo=blog-starter-template&theme=dark)
 
 ---
 
